@@ -1,4 +1,4 @@
-const CACHE_NAME = "pezzalihub-v8-atmosphera";
+const CACHE_NAME = "pezzalihub-v9-agente";
 const APP_SHELL = [
   "/",
   "/index.html",

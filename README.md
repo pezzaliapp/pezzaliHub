@@ -17,6 +17,10 @@ il punto dell'ecosistema [PezzaliAPP](https://www.pezzaliapp.com) dedicato ai da
 | **EarthRadar** | Vista della Terra e di ciò che si muove sopra di noi | <https://www.alessandropezzali.it/EarthRadar/> |
 | **Il Quaderno di Micelio** | Pioggia, suolo, habitat e osservazioni nel bosco | <https://ilquadernodimicelio.it> |
 
+## Le app come strumenti
+
+Nella homepage, la sezione **Agente** mostra le app come strumenti di un agente a ciclo chiuso: *Ragiona* (NEXUM), *Agisci* (ROAD SENSE, NOWCAST), *Osserva* (ATMOSPHERA, Finestrino, EarthRadar, Micelio), con il blocco di sicurezza finale e il collegamento al ciclo in 3D di PezzaliHub 3D.
+
 ## Struttura
 
 - `index.html` — homepage single-file (HTML + CSS inline)

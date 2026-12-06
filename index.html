@@ -67,6 +67,19 @@ h2{font-size:clamp(32px,5vw,52px);line-height:1.04;letter-spacing:-.045em;margin
 .card.nexum h3{font-size:clamp(31px,4vw,40px);letter-spacing:.28em;font-weight:500}.card.nexum h3 b{color:#d9a54a;font-weight:500}.card.nexum p{max-width:72ch}
 .card.desktop{grid-column:1/-1;min-height:auto}.card.desktop p{max-width:72ch}.eco+.grid{margin-top:18px}
 .card.atmosphera{grid-column:1/-1;min-height:auto}.card.atmosphera p{max-width:72ch}
+.loop{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;position:relative}
+.fase{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:linear-gradient(145deg,var(--panel),var(--panel2));position:relative}
+.fase .n{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.fase h3{font-size:28px;letter-spacing:-.03em;margin:8px 0 6px}
+.fase p{color:var(--muted);margin:0 0 16px;font-size:15px}
+.fase .meta{display:flex;gap:8px;flex-wrap:wrap}
+.fase.ragiona{border-color:rgba(217,165,74,.38)}.fase.ragiona .n{color:#d9a54a}
+.fase.agisci{border-color:rgba(97,174,247,.32)}.fase.agisci .n{color:var(--blue)}
+.fase.osserva{border-color:rgba(57,217,138,.32)}.fase.osserva .n{color:var(--green)}
+.fase:not(:last-child):after{content:"→";position:absolute;right:-14px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:20px;z-index:2}
+.ritorno{margin-top:14px;text-align:center;color:var(--muted);font-size:14px}
+.cancello{margin-top:18px;border:1px dashed rgba(240,166,74,.5);border-radius:18px;padding:18px 22px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cancello strong{color:var(--amber)}.cancello p{margin:4px 0 0;color:var(--muted);font-size:14px;max-width:70ch}
 .philosophy{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0a1412}
 .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
 .principles strong{font-size:18px}.principles p{color:var(--muted);font-size:14px;margin:8px 0 0}
@@ -79,6 +92,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--muted);f
 @media(max-width:760px){
  .links{display:none}.hero{padding:72px 0 54px}.signal,.grid,.principles,.eco{grid-template-columns:1fr}
  .section-head{display:block}.section-copy{margin-top:14px}.card{min-height:auto}
+ .loop{grid-template-columns:1fr}.fase:not(:last-child):after{content:"↓";right:50%;top:auto;bottom:-20px;transform:translateX(50%)}
  h1{font-size:clamp(46px,15vw,70px)}
 }
 </style>
@@ -90,6 +104,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--muted);f
     <div class="links">
       <a href="#live">Live</a>
       <a href="#idea">Il progetto</a>
+      <a href="#agente">Agente</a>
       <a href="https://www.pezzaliapp.com" target="_blank" rel="noopener">PezzaliAPP ↗</a>
       <a href="https://www.alessandropezzali.it" target="_blank" rel="noopener">Laboratorio ↗</a>
     </div>
@@ -176,6 +191,40 @@ footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--muted);f
     <div class="meta"><span class="tag">satellite</span><span class="tag">GOES-16</span><span class="tag">uragani</span><span class="tag">3D</span></div>
     <a class="open" href="https://atmosphera.pezzalihub.app/" target="_blank" rel="noopener">Apri ATMOSPHERA →</a>
    </article>
+  </div>
+ </div>
+</section>
+
+<section id="agente">
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="eyebrow">Ciclo chiuso</div><h2>Le app come strumenti.<br>Il controllo resta tuo.</h2></div>
+   <p class="section-copy">Un agente non risponde e basta: ragiona, agisce, osserva il risultato e ripete. Le app di PezzaliHub sono i suoi strumenti, ognuna in una fase del giro.</p>
+  </div>
+  <div class="loop">
+   <div class="fase ragiona">
+    <div class="n">1 · Ragiona</div>
+    <h3>Collegare</h3>
+    <p>Mettere insieme eventi, luoghi e fonti diverse per capire cosa sta succedendo e decidere il passo successivo.</p>
+    <div class="meta"><span class="tag">NEXUM</span></div>
+   </div>
+   <div class="fase agisci">
+    <div class="n">2 · Agisci</div>
+    <h3>Segnalare</h3>
+    <p>Trasformare una lettura in un avviso concreto per chi è vicino: una buca, un ostacolo, un temporale in arrivo.</p>
+    <div class="meta"><span class="tag">ROAD SENSE</span><span class="tag">NOWCAST</span></div>
+   </div>
+   <div class="fase osserva">
+    <div class="n">3 · Osserva</div>
+    <h3>Verificare</h3>
+    <p>Tornare ai dati reali per vedere cosa è successo davvero: radar, satelliti, cielo, bosco.</p>
+    <div class="meta"><span class="tag">ATMOSPHERA</span><span class="tag">Finestrino</span><span class="tag">EarthRadar</span><span class="tag">Micelio</span></div>
+   </div>
+  </div>
+  <p class="ritorno">↻ e si ricomincia, finché il risultato è dentro la soglia</p>
+  <div class="cancello">
+   <div><strong>Il blocco di sicurezza</strong><p>Nessuna app decide al posto tuo. Le indicazioni sono probabilistiche, non sostituiscono le allerte ufficiali, e l'ultimo passo, quello che porta fuori, resta sempre a una persona.</p></div>
+   <a class="btn" href="https://www.alessandropezzali.it/hub3d/" target="_blank" rel="noopener">Guarda il ciclo in 3D ↗</a>
   </div>
  </div>
 </section>
